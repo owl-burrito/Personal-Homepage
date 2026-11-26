@@ -24,19 +24,6 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 
-    // --- FOOTER META ---
-    var locationEl = document.getElementById('page-location');
-    var modifiedEl = document.getElementById('last-modified');
-
-    if (locationEl) {
-        locationEl.textContent = window.location.href;
-    }
-
-    if (modifiedEl) {
-        var modDate = new Date(document.lastModified);
-        modifiedEl.textContent = isNaN(modDate.getTime()) ? document.lastModified : modDate.toLocaleString();
-    }
-
     // --- SCROLL TO TOP ---
     var scrollTopBtn = document.getElementById('scroll-to-top');
     if (scrollTopBtn) {

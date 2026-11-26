@@ -1176,14 +1176,6 @@ footer p, .footer p {
     margin: 5px 0;
 }
 
-.footer-meta {
-    font-size: 0.8rem;
-    color: var(--text-muted);
-    border-top: 1px dotted var(--border-color);
-    padding-top: 10px;
-    margin-top: 10px;
-}
-
 /* --- PROJECT GRID --- */
 .project-grid {
     display: grid;

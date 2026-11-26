@@ -195,19 +195,9 @@ How it works:
 
 Because the state is stored in `localStorage`, the user's chosen mode persists after page reloads and while moving between pages.
 
-### Footer Location and Last Modified Date
+### Footer
 
-Each page footer contains:
-
-- `#page-location`
-- `#last-modified`
-
-JavaScript fills these values automatically:
-
-- `window.location.href` displays the current page address.
-- `document.lastModified` displays the browser's last known modification date for the file.
-
-This satisfies the assignment requirement to show page location and last modification date using JavaScript.
+The footer keeps only the copyright line and the short sign-off. The former `#page-location`, `#last-modified` and compliance-links block was retired from the public pages, and the matching JavaScript and styles were removed with it.
 
 ### Scroll-to-Top Button
 
