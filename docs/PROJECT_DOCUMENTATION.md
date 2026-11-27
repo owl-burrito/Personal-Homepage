@@ -1,8 +1,8 @@
-# Siam's Scrapbook - Project Documentation
+# The Hootbook - Project Documentation
 
 ## 1. Project Overview
 
-`Siam's Scrapbook` is a personal homepage project for CSE 391. The goal is to present personal information, academic background, hobbies, experiences, and projects through a web page that feels like a decorated scrapbook or notebook.
+`The Hootbook` is a personal homepage project for CSE 391. The goal is to present personal information, academic background, hobbies, experiences, and projects through a web page that feels like a decorated scrapbook or notebook.
 
 The design is intentionally personal rather than corporate. It uses a binder/notebook layout, paper textures, doodles, decorative tape, handwritten-style fonts, and a pastel gothic color palette. The project also demonstrates required web development concepts: multiple pages, navigation, internal and external links, images, lists, tables, forms, CSS styling, JavaScript, dark/light mode, hover effects, and footer metadata.
 
@@ -11,7 +11,7 @@ The project is built with plain XHTML-style HTML, CSS, and JavaScript. It does n
 ## 2. File Structure
 
 ```text
-22299030_CSE391_Assignment_1/
+CSE391_Assignment_1/
   index.html
   hobbies.html
   experiences.html
@@ -91,7 +91,7 @@ The site uses three types of navigation:
 
 - Main internal navigation between pages: `index.html`, `hobbies.html`, `experiences.html`, and `projects.html`
 - Anchor navigation within pages, such as `#about`, `#education`, and `#skills`
-- External links, including BRAC University, the CSE 391 Discord, GitHub, YouTube, and project repositories
+- External links, including the CSE 391 Discord, GitHub, YouTube, and project repositories
 
 The active page is marked with the `active` class on the correct navigation link. The CSS makes the active link look like a hand-drawn circled label.
 

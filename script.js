@@ -138,15 +138,15 @@ document.addEventListener('DOMContentLoaded', function() {
             }
 
             var payload = {
-                _subject: "🌸 Message from Siam's Scrapbook! 🌸",
-                "Form Origin":    "Siam's Scrapbook Website",
+                _subject: "🌸 Message from The Hootbook! 🌸",
+                "Form Origin":    "The Hootbook Website",
                 "Sender Name":    nameVal,
                 "Contact Info":   contactVal,
                 "Message Details": msgVal,
                 "Sent At":        new Date().toLocaleString()
             };
 
-            showNotification('🌸 Sending...', 'Sending your message to Siam...', false);
+            showNotification('🌸 Sending...', 'Sending your message...', false);
             if (modalCloseBtn) {
                 modalCloseBtn.disabled = true;
                 modalCloseBtn.textContent = 'Wait...';
@@ -164,10 +164,10 @@ document.addEventListener('DOMContentLoaded', function() {
                 if (!response.ok) {
                     throw new Error('Form submission was not accepted.');
                 }
-                showNotification('🌸 Success!', 'Your message has been sent successfully to Siam! 🌸', true);
+                showNotification('🌸 Success!', 'Your message has been sent successfully! 🌸', true);
             })
             .catch(function(error) {
-                showNotification('🌸 Not Sent!', 'Your message could not be confirmed. Please try again in a bit or contact Siam directly. 🌸', false);
+                showNotification('🌸 Not Sent!', 'Your message could not be confirmed. Please try again in a bit or contact me directly. 🌸', false);
             });
         });
     }

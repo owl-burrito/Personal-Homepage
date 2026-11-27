@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="240" height="240" xml:space="preserve" style="fill: none; stroke: #3b204c; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round;">
+  <!-- Soft pastel backdrop for profile framing -->
+  <circle cx="60" cy="60" r="54" style="fill: #ffe5ec; stroke: #be9ecb; stroke-width: 1.6;" />
+
+  <!-- Sparkles -->
+  <polygon points="24,32 25.5,37 30.5,38.5 25.5,40 24,45 22.5,40 17.5,38.5 22.5,37" style="fill: #ffd8e6; stroke-width: 1.2;" />
+  <polygon points="96,76 97,79.5 100.5,80.5 97,81.5 96,85 95,81.5 91.5,80.5 95,79.5" style="fill: #fffdf5; stroke-width: 1.2;" />
+
+  <!-- Small branch & mint leaves behind feet -->
+  <path d="M 28,96 Q 60,92 92,96" style="stroke-width: 2.4;" />
+  <path d="M 86,95 C 94,91 98,84 88,86 Z" style="fill: #c7f9cc;" />
+  <path d="M 32,95 C 24,92 22,85 31,87 Z" style="fill: #c7f9cc;" />
+
+  <!-- Owl body -->
+  <path d="M 34,58 C 34,34 45,26 60,26 C 75,26 86,34 86,58 C 86,80 76,92 60,92 C 44,92 34,80 34,58 Z" style="fill: #be9ecb;" />
+
+  <!-- Ear tufts -->
+  <path d="M 38,38 L 32,22 L 48,30" style="fill: #be9ecb;" />
+  <path d="M 82,38 L 88,22 L 72,30" style="fill: #be9ecb;" />
+
+  <!-- Wings -->
+  <path d="M 35,54 C 26,62 27,80 38,85 C 40,78 40,66 38,56 Z" style="fill: #be9ecb;" />
+  <path d="M 85,54 C 94,62 93,80 82,85 C 80,78 80,66 82,56 Z" style="fill: #be9ecb;" />
+
+  <!-- Cream belly -->
+  <path d="M 42,64 C 42,58 78,58 78,64 C 78,82 70,91 60,91 C 50,91 42,82 42,64 Z" style="fill: #fffcf2;" />
+
+  <!-- Belly feather scallops -->
+  <path d="M 50,70 Q 53,74 56,70" style="stroke-width: 1.6;" />
+  <path d="M 64,70 Q 67,74 70,70" style="stroke-width: 1.6;" />
+  <path d="M 57,78 Q 60,82 63,78" style="stroke-width: 1.6;" />
+
+  <!-- Facial disc -->
+  <circle cx="49" cy="48" r="12" style="fill: #fffdf5;" />
+  <circle cx="71" cy="48" r="12" style="fill: #fffdf5;" />
+  <path d="M 49,36 Q 60,40 71,36" style="fill: none;" />
+
+  <!-- Big expressive eyes (matching gothic-eyes style) -->
+  <circle cx="49" cy="48" r="6" style="fill: #3b204c;" />
+  <circle cx="47" cy="45.5" r="2.2" style="fill: #ffffff; stroke: none;" />
+  <circle cx="51.5" cy="50" r="1" style="fill: #ffffff; stroke: none;" />
+
+  <circle cx="71" cy="48" r="6" style="fill: #3b204c;" />
+  <circle cx="69" cy="45.5" r="2.2" style="fill: #ffffff; stroke: none;" />
+  <circle cx="73.5" cy="50" r="1" style="fill: #ffffff; stroke: none;" />
+
+  <!-- Subtle blush cheeks -->
+  <ellipse cx="39" cy="54" rx="3.2" ry="1.8" style="fill: #ffccd5; stroke: none;" />
+  <ellipse cx="81" cy="54" rx="3.2" ry="1.8" style="fill: #ffccd5; stroke: none;" />
+
+  <!-- Cute beak -->
+  <polygon points="60,51 56.5,56 60,60 63.5,56" style="fill: #db4d94;" />
+
+  <!-- Talons on branch -->
+  <path d="M 49,90 L 49,95 M 52,90 L 52,95 M 46,91 L 46,95" style="stroke-width: 2;" />
+  <path d="M 68,90 L 68,95 M 71,90 L 71,95 M 74,91 L 74,95" style="stroke-width: 2;" />
+
+  <!-- Cherry blossom tucked by right ear -->
+  <g transform="translate(62, 10) scale(0.85)">
+    <path d="M 25,25 C 22,17 17,17 20,24 C 15,20 12,24 19,26 C 12,29 15,34 20,29 C 22,35 27,35 25,29 C 30,34 32,29 26,26 C 32,24 30,20 25,24 Z" style="fill: #ffccd5; stroke-width: 1.5;" />
+    <circle cx="22.5" cy="26" r="2" style="fill: #ffb7c5; stroke: #3b204c; stroke-width: 0.8;" />
+  </g>
+</svg>
